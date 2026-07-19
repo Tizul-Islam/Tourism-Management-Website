@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "tsx watch src/server.ts",
     "build": "vite build",
     "lint": "oxlint",
     "preview": "vite preview"
@@ -23,7 +23,8 @@
     "react-simple-typewriter": "^5.0.1",
     "react-tooltip": "^6.0.8",
     "sweetalert2": "^11.26.25",
-    "swiper": "^14.0.5"
+    "swiper": "^14.0.5",
+    "tsup": "^8.5.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.3",

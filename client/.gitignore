@@ -23,4 +23,10 @@ dist-ssr
 *.sln
 *.sw?
 
-.vercel
+
+node_modules
+dist
+.env
+src/generated
+scratch
+.vercel 
