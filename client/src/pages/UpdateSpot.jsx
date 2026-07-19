@@ -14,7 +14,7 @@ const UpdateSpot = () => {
   useEffect(() => {
     const fetchSpot = async () => {
       try {
-        const response = await axios.get(`http://localhost:5000/api/spots/${id}`);
+        const response = await axios.get(`https://server-inky-mu-57.vercel.app/api/spots/${id}`);
         setSpot(response.data);
       } catch (error) {
         Swal.fire({
@@ -48,7 +48,7 @@ const UpdateSpot = () => {
     };
 
     try {
-      await axios.put(`http://localhost:5000/api/spots/${id}`, updatedData);
+      await axios.put(`https://server-inky-mu-57.vercel.app/api/spots/${id}`, updatedData);
       Swal.fire({
         title: 'Success!',
         text: 'Spot updated successfully!',

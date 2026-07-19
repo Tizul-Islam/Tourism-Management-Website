@@ -10,7 +10,7 @@ const CountriesSection = () => {
   useEffect(() => {
     const fetchCountries = async () => {
       try {
-        const response = await axios.get('http://localhost:5000/api/countries');
+        const response = await axios.get('https://server-inky-mu-57.vercel.app/api/countries');
         setCountries(response.data);
       } catch (error) {
         console.error('Error fetching countries:', error);

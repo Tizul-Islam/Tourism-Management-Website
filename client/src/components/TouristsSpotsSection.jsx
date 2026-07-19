@@ -11,7 +11,7 @@ const TouristsSpotsSection = () => {
   useEffect(() => {
     const fetchSpots = async () => {
       try {
-        const response = await axios.get('http://localhost:5000/api/spots');
+        const response = await axios.get('https://server-inky-mu-57.vercel.app/api/spots');
         setSpots(response.data.slice(0, 6));
       } catch (error) {
         console.error('Error fetching spots:', error);

@@ -13,7 +13,7 @@ const ViewDetails = () => {
   useEffect(() => {
     const fetchSpotDetails = async () => {
       try {
-        const response = await axios.get(`http://localhost:5000/api/spots/${id}`);
+        const response = await axios.get(`https://server-inky-mu-57.vercel.app/api/spots/${id}`);
         setSpot(response.data);
       } catch (error) {
         console.error('Error fetching spot details:', error);

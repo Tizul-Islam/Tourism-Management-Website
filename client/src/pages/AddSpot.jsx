@@ -27,7 +27,7 @@ const AddSpot = () => {
     };
 
     try {
-      const response = await axios.post('http://localhost:5000/api/spots', newSpot);
+      const response = await axios.post('https://server-inky-mu-57.vercel.app/api/spots', newSpot);
       if (response.data._id) {
         Swal.fire({
           title: 'Success!',

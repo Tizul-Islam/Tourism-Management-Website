@@ -12,7 +12,7 @@ const MyList = () => {
 
   useEffect(() => {
     if (user?.email) {
-      axios.get(`http://localhost:5000/api/spots/my-list/${user.email}`)
+      axios.get(`https://server-inky-mu-57.vercel.app/api/spots/my-list/${user.email}`)
         .then(res => {
           setSpots(res.data);
           setLoading(false);
@@ -35,7 +35,7 @@ const MyList = () => {
       confirmButtonText: 'Yes, delete it!'
     }).then((result) => {
       if (result.isConfirmed) {
-        axios.delete(`http://localhost:5000/api/spots/${id}`)
+        axios.delete(`https://server-inky-mu-57.vercel.app/api/spots/${id}`)
           .then(res => {
             if (res.data.message === 'Spot removed') {
               Swal.fire(

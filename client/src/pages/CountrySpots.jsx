@@ -12,7 +12,7 @@ const CountrySpots = () => {
     const fetchSpots = async () => {
       setLoading(true);
       try {
-        const response = await axios.get(`http://localhost:5000/api/spots/country/${country_name}`);
+        const response = await axios.get(`https://server-inky-mu-57.vercel.app/api/spots/country/${country_name}`);
         setSpots(response.data);
       } catch (error) {
         console.error('Error fetching spots by country:', error);

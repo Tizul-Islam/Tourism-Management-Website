@@ -11,7 +11,7 @@ const CountryDetails = () => {
   useEffect(() => {
     const fetchSpotsByCountry = async () => {
       try {
-        const response = await axios.get(`http://localhost:5000/api/countries/${name}/spots`);
+        const response = await axios.get(`https://server-inky-mu-57.vercel.app/api/countries/${name}/spots`);
         setSpots(response.data);
       } catch (error) {
         console.error('Error fetching country spots:', error);

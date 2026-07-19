@@ -16,7 +16,7 @@ const AllSpots = () => {
   const fetchSpots = async () => {
     setLoading(true);
     try {
-      let url = 'http://localhost:5000/api/spots';
+      let url = 'https://server-inky-mu-57.vercel.app/api/spots';
       if (sortOrder) {
         url += `?sort=${sortOrder}`;
       }
