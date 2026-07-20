@@ -21,14 +21,18 @@ const Navbar = () => {
       .catch((error) => toast.error(error.message));
   };
 
+  const handleNavClick = () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
   const navLinks = (
     <>
-      <li><NavLink to="/" className={({isActive}) => isActive ? "text-white font-medium" : "text-gray-400 hover:text-white transition-colors text-sm font-medium"}>Home</NavLink></li>
-      <li><NavLink to="/all-spots" className={({isActive}) => isActive ? "text-white font-medium" : "text-gray-400 hover:text-white transition-colors text-sm font-medium"}>All Tourist Spots</NavLink></li>
+      <li><NavLink to="/" onClick={handleNavClick} className={({isActive}) => isActive ? "text-white font-medium" : "text-gray-400 hover:text-white transition-colors text-sm font-medium"}>Home</NavLink></li>
+      <li><NavLink to="/all-spots" onClick={handleNavClick} className={({isActive}) => isActive ? "text-white font-medium" : "text-gray-400 hover:text-white transition-colors text-sm font-medium"}>All Tourist Spots</NavLink></li>
       {user && (
         <>
-          <li><NavLink to="/add-spot" className={({isActive}) => isActive ? "text-white font-medium" : "text-gray-400 hover:text-white transition-colors text-sm font-medium"}>Add Tourist Spot</NavLink></li>
-          <li><NavLink to="/my-list" className={({isActive}) => isActive ? "text-white font-medium" : "text-gray-400 hover:text-white transition-colors text-sm font-medium"}>My List</NavLink></li>
+          <li><NavLink to="/add-spot" onClick={handleNavClick} className={({isActive}) => isActive ? "text-white font-medium" : "text-gray-400 hover:text-white transition-colors text-sm font-medium"}>Add Tourist Spot</NavLink></li>
+          <li><NavLink to="/my-list" onClick={handleNavClick} className={({isActive}) => isActive ? "text-white font-medium" : "text-gray-400 hover:text-white transition-colors text-sm font-medium"}>My List</NavLink></li>
         </>
       )}
     </>
@@ -40,7 +44,7 @@ const Navbar = () => {
         <div className="flex justify-between items-center">
           
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-3">
+          <Link to="/" onClick={handleNavClick} className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-xl bg-[#c58a3f] flex items-center justify-center shadow-lg">
               <Mountain className="w-6 h-6 text-white" strokeWidth={2.5} />
             </div>
